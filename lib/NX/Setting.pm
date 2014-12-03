@@ -6,6 +6,9 @@ use 5.012;
 use NX::Settings;
 use Carp qw( croak );
 
+# ABSTRACT: user setting for NX
+# VERSION
+
 my %SET;
 
 sub TIESCALAR

@@ -5,6 +5,9 @@ use warnings;
 use v5.10;
 use NX;
 
+# ABSTRACT: User settings for NX
+# VERSION
+
 my %cache;
 
 sub TIEHASH
