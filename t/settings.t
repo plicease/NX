@@ -1,5 +1,6 @@
 use strict;
 use warnings;
+use 5.010;
 use File::HomeDir::Test;
 use Test::More tests => 6;
 use NX;

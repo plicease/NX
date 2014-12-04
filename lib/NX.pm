@@ -2,7 +2,7 @@ package NX;
 
 use strict;
 use warnings;
-use v5.10;
+use 5.010;
 use autodie;
 use File::HomeDir;
 use Path::Class qw( file dir );
