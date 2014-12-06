@@ -2,7 +2,7 @@ package NX::Setting;
 
 use strict;
 use warnings;
-use 5.012;
+use 5.010;
 use NX::Settings;
 use Carp qw( croak );
 
