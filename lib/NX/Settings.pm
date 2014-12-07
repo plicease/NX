@@ -2,7 +2,7 @@ package NX::Settings;
 
 use strict;
 use warnings;
-use 5.010;
+use 5.010001;
 use NX;
 
 # ABSTRACT: User settings for NX
