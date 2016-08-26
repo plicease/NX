@@ -13,13 +13,13 @@ use Path::Class qw( file dir );
 BEGIN {
   eval {
     require NX::Blog;
-    NX::Blog->import(qw( 
-      nx_config
-      nx_system_db
-      nx_cache
-      nx_hash_config
-    ))
-  }
+  };
+  NX::Blog->import(qw( 
+    nx_config
+    nx_system_db
+    nx_cache
+    nx_hatch_config
+  ))
 }
 
 sub nx_home

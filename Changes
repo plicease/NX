@@ -1,6 +1,7 @@
 Revision history for {{$dist->name}}
 
 {{$NEXT}}
+  - fix misimport fixes new feature that was supposed to work in 0.02
 
 0.03      2016-08-26 13:55:25 -0400
   - rm bogus require
