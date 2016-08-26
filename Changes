@@ -1,6 +1,7 @@
 Revision history for {{$dist->name}}
 
 {{$NEXT}}
+  - rm bogus require
 
 0.02      2016-08-26 13:54:08 -0400
   - Log blogity blog stuff when it is available
