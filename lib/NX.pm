@@ -10,6 +10,18 @@ use Path::Class qw( file dir );
 # ABSTRACT: NX
 # VERSION
 
+BEGIN {
+  eval {
+    require NX::Blog;
+    NX::Blog->import(qw( 
+      nx_config
+      nx_system_db
+      nx_cache
+      nx_hash_config
+    ))
+  }
+}
+
 sub nx_home
 {
   state $home;
