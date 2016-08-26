@@ -1,6 +1,8 @@
 Revision history for {{$dist->name}}
 
 {{$NEXT}}
+
+0.04      2016-08-26 14:00:27 -0400
   - fix misimport fixes new feature that was supposed to work in 0.02
 
 0.03      2016-08-26 13:55:25 -0400
