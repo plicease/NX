@@ -1,6 +1,8 @@
 Revision history for {{$dist->name}}
 
 {{$NEXT}}
+
+0.02      2016-08-26 13:54:08 -0400
   - Log blogity blog stuff when it is available
 
 0.01      2013-07-29 19:09:49 America/New_York
