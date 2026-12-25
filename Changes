@@ -1,6 +1,7 @@
 Revision history for {{$dist->name}}
 
 {{$NEXT}}
+  - Release is now automated with a GitHub Actions workflow
 
 0.05      2017-01-17 14:45:17 -0500
   - Fix bug where set.pl et al were not being installed
